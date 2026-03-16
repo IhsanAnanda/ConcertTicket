@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: concert
+  namespace: concert-ticket
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: concert
+  template:
+    metadata:
+      labels:
+        app: concert
+    spec:
+      containers:
+      - name: concert
+        image: concert-ticket-concerts:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8091
+        env:
+        - name: SPRING_KAFKA_BOOTSTRAP_SERVERS
+          value: "kafka:9092"
+        - name: KAFKA_BOOTSTRAP_ADDRESS
+          value: "kafka:9092"
+        - name: KAFKA_BOOTSTRAPADDRESS
+          value: "kafka:9092"
+        - name: SPRING_DATASOURCE_URL
+          value: "jdbc:mysql://host.docker.internal:3306/ticketDB"
+        - name: SPRING_DATASOURCE_USERNAME
+          value: "root"
+        - name: SPRING_DATASOURCE_PASSWORD
+          value: "root"
+        - name: SPRING_REDIS_HOST
+          value: "redis"
+        - name: SPRING_REDIS_PORT
+          value: "6379"
+
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: concert
+  namespace: concert-ticket
+spec:
+  ports:
+    - port: 8091
+      targetPort: 8091
+  selector:
+    app: concert

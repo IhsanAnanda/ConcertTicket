@@ -1,0 +1,176 @@
+{
+  "info": {
+    "_postman_id": "6bfbac10-0611-431d-8d11-c39dc19dcde7",
+    "name": "ConcertTicket",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "12982313"
+  },
+  "item": [
+    {
+      "name": "Concerts",
+      "item": [
+        {
+          "name": "concerts",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/v1/concerts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "v1",
+                "concerts"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8090/api/v1/concerts",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8090",
+                  "path": [
+                    "api",
+                    "v1",
+                    "concerts"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 16 Mar 2026 08:41:19 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"error\": false,\n    \"message\": null,\n    \"result\": null,\n    \"listResult\": [\n        {\n            \"id\": 1,\n            \"name\": \"Summer Vibes\",\n            \"artist\": \"The Sunshines\",\n            \"venue\": \"Open Air Arena\",\n            \"startTime\": [\n                2026,\n                6,\n                15,\n                19,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                6,\n                15,\n                22,\n                0\n            ],\n            \"totalCapacity\": 5000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 75,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Rock the Night\",\n            \"artist\": \"Midnight Runners\",\n            \"venue\": \"City Hall\",\n            \"startTime\": [\n                2026,\n                7,\n                20,\n                20,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                7,\n                20,\n                23,\n                0\n            ],\n            \"totalCapacity\": 3000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 100,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 3,\n            \"name\": \"Classical Evening\",\n            \"artist\": \"Symphony Orchestra\",\n            \"venue\": \"Grand Theater\",\n            \"startTime\": [\n                2026,\n                8,\n                10,\n                18,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                8,\n                10,\n                21,\n                0\n            ],\n            \"totalCapacity\": 1500,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 150,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 4,\n            \"name\": \"Electronic Groove\",\n            \"artist\": \"DJ Spark\",\n            \"venue\": \"Neon Club\",\n            \"startTime\": [\n                2026,\n                9,\n                5,\n                22,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                9,\n                6,\n                2,\n                0\n            ],\n            \"totalCapacity\": 1000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 50,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 5,\n            \"name\": \"Jazz Fest\",\n            \"artist\": \"Smooth Quintet\",\n            \"venue\": \"Downtown Park\",\n            \"startTime\": [\n                2026,\n                5,\n                12,\n                17,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                5,\n                12,\n                21,\n                0\n            ],\n            \"totalCapacity\": 2000,\n            \"status\": \"COMPLETED\",\n            \"basePrice\": 60,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 6,\n            \"name\": \"Pop Explosion\",\n            \"artist\": \"Stella Nova\",\n            \"venue\": \"Mega Stadium\",\n            \"startTime\": [\n                2026,\n                10,\n                30,\n                19,\n                30\n            ],\n            \"endTime\": [\n                2026,\n                10,\n                30,\n                22,\n                30\n            ],\n            \"totalCapacity\": 20000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 120,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 7,\n            \"name\": \"Acoustic Sessions\",\n            \"artist\": \"Liam Woods\",\n            \"venue\": \"The Coffee House\",\n            \"startTime\": [\n                2026,\n                4,\n                25,\n                19,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                4,\n                25,\n                21,\n                0\n            ],\n            \"totalCapacity\": 200,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 40,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 8,\n            \"name\": \"Hip Hop Summit\",\n            \"artist\": \"MC Rhythms\",\n            \"venue\": \"Urban Expo\",\n            \"startTime\": [\n                2026,\n                11,\n                15,\n                20,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                11,\n                15,\n                23,\n                30\n            ],\n            \"totalCapacity\": 8000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 90,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 9,\n            \"name\": \"Country Roads\",\n            \"artist\": \"The Rangers\",\n            \"venue\": \"Valley Amphitheater\",\n            \"startTime\": [\n                2026,\n                7,\n                4,\n                18,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                7,\n                4,\n                22,\n                0\n            ],\n            \"totalCapacity\": 10000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 80,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        },\n        {\n            \"id\": 10,\n            \"name\": \"Reggae Sunsplash\",\n            \"artist\": \"Island Boyz\",\n            \"venue\": \"Beachfront Stage\",\n            \"startTime\": [\n                2026,\n                8,\n                25,\n                16,\n                0\n            ],\n            \"endTime\": [\n                2026,\n                8,\n                25,\n                23,\n                0\n            ],\n            \"totalCapacity\": 5000,\n            \"status\": \"UPCOMING\",\n            \"basePrice\": 65,\n            \"createdAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ],\n            \"updatedAt\": [\n                2026,\n                3,\n                16,\n                14,\n                27,\n                14\n            ]\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "concertsById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/v1/concert/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "v1",
+                "concert",
+                "1"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8090/api/v1/concert/1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8090",
+                  "path": [
+                    "api",
+                    "v1",
+                    "concert",
+                    "1"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 16 Mar 2026 09:44:05 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"error\": null,\n    \"message\": null,\n    \"result\": {\n        \"id\": 1,\n        \"name\": \"Summer Vibes\",\n        \"artist\": \"The Sunshines\",\n        \"venue\": \"Open Air Arena\",\n        \"startTime\": [\n            2026,\n            6,\n            15,\n            19,\n            0\n        ],\n        \"endTime\": [\n            2026,\n            6,\n            15,\n            22,\n            0\n        ],\n        \"totalCapacity\": 5000,\n        \"status\": \"UPCOMING\",\n        \"basePrice\": 75,\n        \"createdAt\": [\n            2026,\n            3,\n            16,\n            14,\n            27,\n            14\n        ],\n        \"updatedAt\": [\n            2026,\n            3,\n            16,\n            14,\n            27,\n            14\n        ]\n    },\n    \"listResult\": null\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
